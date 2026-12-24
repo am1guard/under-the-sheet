@@ -1,0 +1,32 @@
+export const M = {
+  basla: ['Vardiyaya başla', 'Start the shift'], defter: ['Karşılaşma defteri', 'Case book'], nasil: ['Nasıl oynanır', 'How to play'], ayarlar: ['Ayarlar', 'Settings'], geri: ['Geri', 'Back'], devam: ['Devam et', 'Resume'], bastan: ['Vardiyayı baştan al', 'Restart shift'], cik: ['Ana menü', 'Main menu'], yeniden: ['Yeni vardiya', 'New shift'],
+  dil: ['Dil', 'Language'], ses: ['Ses', 'Volume'], kalite: ['Görüntü', 'Graphics'], kal: [['Düşük', 'Orta', 'Yüksek'], ['Low', 'Medium', 'High']], sakin: ['Titrek ışığı azalt', 'Reduce flashing lights'], acik: ['Açık', 'On'], kapali: ['Kapalı', 'Off'], sil: ['İstatistikleri sil', 'Erase statistics'], silindi: ['Silindi', 'Erased'],
+  kurtar: ['Kurtar', 'Rescue'], yak: ['Yak', 'Burn'], karantina: ['Karantina', 'Quarantine'], form: ['Dosya', 'File'], egil: ['Eğil', 'Crouch'], kalk: ['Kalk', 'Stand up'], ort: ['Ört', 'Cover'],
+  h_ort: ['Örtüyü tut ve sürükle.', 'Grab the sheet and drag it.'], h_yakin: ['Tekerlekle yaklaş. Göğsüne ve ağzına bak: nefes alıyor mu?', 'Scroll to lean in. Watch the chest and mouth: is it breathing?'], h_yakinm: ['İki parmakla yaklaş. Göğsüne ve ağzına bak: nefes alıyor mu?', 'Pinch to lean in. Watch the chest and mouth: is it breathing?'], h_form: ['Dosyayı oku. Bazı belirtilerin açıklaması orada yazar.', 'Read the file. Some signs are explained there.'], h_karar: ['Kararını ver. Plakayı basılı tut.', 'Decide. Press and hold a plate.'], h_tehdit: ['Hemen ört!', 'Cover it, now!'],
+  f_no: ['Dosya no', 'File no.'], f_ad: ['Ad', 'Name'], f_yas: ['Yaş', 'Age'], f_isi: ['Vücut ısısı', 'Body temp.'], f_neden: ['Kabul nedeni', 'Cause'], f_not: ['Not', 'Note'], f_baslik: ['Şehir Hastanesi. Bodrum 2', 'City Hospital. Basement 2'],
+  duraklat: ['Mola', 'Paused'], cevir: ['Telefonu yan çevir', 'Turn your phone sideways'], yukleniyor: ['Işıklar açılıyor', 'Lights warming up'], hata: ['Bir görsel yüklenemedi. Sayfayı yenile.', 'An image failed to load. Reload the page.'],
+  puan: ['Puan', 'Score'], dogru: ['Doğru', 'Correct'], yanlis: ['Hata', 'Mistakes'], sure: ['Süre', 'Time'], eniyi: ['En iyi', 'Best'], vardiya: ['Vardiya', 'Shifts'], saldiri: ['Saldırı', 'Attacks'], yeni: ['Yeni rekor', 'New best'], hatalar: ['Yanlış kararlar', 'Wrong calls'], kusursuz: ['Hiç yanlış karar yok.', 'Not one wrong call.'], bilinmiyor: ['Henüz görülmedi', 'Not seen yet'],
+  turler: { K: ['Yaşıyor', 'Alive'], Y: ['Ölü', 'Dead'], Q: ['İnsan değil', 'Not human'] },
+  sa: ['Seni yakaladı. Sedye boş.', 'It got you. The gurney is empty.'],
+  hatalarM: {
+    YK: ['Fırından ses geliyor. Yaşıyordu.', 'There is a sound from the furnace. That one was alive.'], YQ: ['Fırın söndü. İçerideki yanmadı.', 'The furnace went out. The thing inside did not burn.'],
+    QK: ['Kapıyı yumrukluyor. Yaşayan birini kilitledin.', 'Fists on the door. You locked up a living person.'], QY: ['Hücrede yalnız bir ceset var. Boşa giden bir oda.', 'Only a corpse in the cell. A wasted room.'],
+    KQ: ['Asansör yukarı çıktı. İçindeki insan değildi.', 'The lift went up. What was inside was not human.'], KY: ['Doktor telefonda: "Bu adam öleli çok olmuş."', 'The doctor on the phone: "This one has been dead for hours."'],
+  },
+  yukari: ['Üst kattan ses kesildi.', 'The floor above has gone quiet.'], donus: ['Karantina odasında ölü bulundu. İçeri sağ girmişti.', 'Found dead in quarantine. Entered alive.'], donusNot: ['Kapının iç yüzünde tırnak izleri.', 'Nail marks on the inside of the door.'], donusAc: ['Onu karantinaya sen kapatmıştın. Artık gerçekten ölüydü.', 'You had locked this one in. Now truly dead.'],
+  son: {
+    temiz: [['Gün doğdu', 'Daybreak'], ['Örtüler katlandı. Yukarıda birkaç kişi senin yüzünden nefes alıyor. Bir çekmece aralık kalmış.', 'The sheets are folded. A few people upstairs are breathing because of you. One drawer is slightly open.']],
+    siradan: [['Sıradan bir gece', 'An ordinary night'], ['Vardiya bitti. Hangilerinde yanıldığını kimse sana söylemeyecek. Sen biliyorsun.', 'The shift is over. No one will ever tell you which ones you got wrong. You know.']],
+    kacis: [['Yukarı gönderdiklerin', 'The ones you sent up'], ['Asansör üst katta duruyor. Koridorda yürüyorlar. Hepsinin üstünde senin imzan var.', 'The lift is waiting upstairs. They are walking the corridor. Every one of them has your signature.']],
+    firin: [['Fırının sesi', 'What the furnace said'], ['Fırın soğudu. Camın iç yüzündeki izi silmeye çalıştın. İçeriden.', 'The furnace has cooled. You tried to wipe the print off the glass. It is on the inside.']],
+    olum: [['26. sedye', 'Gurney 26'], ['Soğuk. Yüzünde beyaz bir örtü var. Biri örtünün ucunu tuttu. Nefes al ki görsün.', 'Cold. A white sheet on your face. Someone takes hold of the edge. Breathe, so they can see.']],
+  },
+  kilavuz: [
+    [['Sedyeleri incele. Örtüyü tut, sürükle, altına bak. Kararını vermeden önce dosyayı oku.', 'Examine each gurney. Grab the sheet, drag it, look beneath. Read the file before you decide.']],
+    [['Kurtar', 'Rescue'], ['Hâlâ yaşıyorsa. Soğukta nefesi buharlanır, göğsü düzenli oynar.', 'Still alive. Breath fogs in the cold and the chest moves steadily.']],
+    [['Yak', 'Burn'], ['Gerçekten ölmüşse. Ölüler de seğirir, iç çeker, kayar. Düzenli nefes almaz.', 'Truly dead. The dead twitch, sigh and slip too. They never breathe steadily.']],
+    [['Karantina', 'Quarantine'], ['İnsan değilse. Bedeni, davranışı ya da dosyası birbirini tutmaz.', 'Not human. Body, behaviour and file do not agree.']],
+    [['Tehlike', 'Danger'], ['Bazıları açıkta kalınca uyanır. Işık titrer ve uğultu yükselirse hemen ört. Üç saldırı vardiyanı bitirir.', 'Some wake when left uncovered. If the lights shiver and the hum rises, cover them at once. Three attacks end your shift.']],
+  ],
+  tuslar: [[['Sol fare', 'Left mouse'], ['Örtüyü tut', 'Grab the sheet']], [['Tekerlek ya da sağ fare', 'Wheel or right mouse'], ['Yaklaş', 'Lean in']], [['Boşluk', 'Space'], ['Hızla ört', 'Cover quickly']], [['F', 'F'], ['Dosya', 'File']], [['S', 'S'], ['Sedyenin altına bak', 'Look under the gurney']], [['1, 2, 3 basılı', 'Hold 1, 2, 3'], ['Kurtar, yak, karantina', 'Rescue, burn, quarantine']], [['Esc', 'Esc'], ['Mola', 'Pause']]],
+};

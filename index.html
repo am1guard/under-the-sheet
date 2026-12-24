@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#050807">
+<meta name="description" content="Gece vardiyasında bir morg. Yirmi beş sedye. Örtünün altındakilerin hepsi ölü değil, hepsi insan da değil.">
+<title>UNDER THE SHEET</title>
+<link rel="icon" href="assets/dam_kurtar.webp">
+<link rel="stylesheet" href="stil.css">
+<link rel="modulepreload" href="lib/three.module.js">
+</head>
+<body>
+<div id="sahne"></div>
+<div id="hud" hidden>
+  <div id="ust"><span id="no"></span><span id="saat"></span><span id="yaralar" aria-hidden="true"></span></div>
+  <button id="mola" class="yazi-dugme" aria-label="Esc">II</button>
+  <div id="araclar"><button id="b-form"></button><button id="b-egil"></button><button id="b-ort"></button></div>
+  <div id="kararlar">
+    <button class="plaka" data-k="K"><i></i><img src="assets/dam_kurtar.webp" alt=""><b></b></button>
+    <button class="plaka" data-k="Y"><i></i><img src="assets/dam_yak.webp" alt=""><b></b></button>
+    <button class="plaka" data-k="Q"><i></i><img src="assets/dam_karantina.webp" alt=""><b></b></button>
+  </div>
+  <p id="altyazi" role="status"></p><p id="sonuc" role="status"></p><p id="ipucu"></p>
+</div>
+<div id="dosya" hidden><div id="kagit"></div></div>
+<main id="ekran"></main>
+<div id="cevir"><p></p></div>
+<noscript>JavaScript gerekli.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
